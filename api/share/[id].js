@@ -46,12 +46,24 @@ const POSTS = {
       "AMaDaS Research Group at HUTECH Conference for Young Scientists 2026 (CYSG 2026).",
     image: `${SITE_ORIGIN}/img/blog/Hutech_Conf/cert1.png`,
   },
-
   "post-08": {
     title: "AMaDaS Research Group at ICT 2026 National Science Conference",
     description:
       "AMaDaS Research Group at ICT 2026 National Science Conference.",
     image: `${SITE_ORIGIN}/img/blog/ICT2026/AMaDaS_ICT.jpg`,
+  },
+
+  "post-09": {
+    title: "AMaDaS Research Group at the 8th International Conference on Green Technology and Sustainable Development (GTSD 2026)",
+    description:
+      "AMaDaS Research Group at the 8th International Conference on Green Technology and Sustainable Development (GTSD 2026).",
+    image: `${SITE_ORIGIN}/img/blog/GTSD_2026/GTSD.png`,
+  },
+  "post-10": {
+    title: "AMaDaS Research Group at the Conference on the Implementation of Resolution No. 57-NQ/TW",
+    description:
+      "AMaDaS Research Group at the Conference on the Implementation of Resolution No. 57-NQ/TW.",
+    image: `${SITE_ORIGIN}/img/blog/TGU_confe/Hoinghi_TGU.png`,
   },
 
 };
